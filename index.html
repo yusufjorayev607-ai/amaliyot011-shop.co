@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>shop.co</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	<link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+	<!-- HEADER -->
+	<header>
+		<div class="container header">
+			<div class="menu">
+				<i class="fa-solid fa-bars" id="btn-minu"></i>
+				<i class="fa-solid fa-xmark hidden" id="btn-close"></i>
+			</div>
+			<a href="#"><img src="./icons/SHOP.CO.svg" alt="" class="logo">
+			</a>
+			<nav class="nav">
+				<ul class="header-navigation">
+					<li class="header-navigation-li">
+						<select name="Shop" class="shop-option" id="shop">
+							<option value="">Shop</option>
+						</select>
+					</li>
+					<li class="header-navigation-li"><a href="#" class="header-navigation-link">On Sale</a></li>
+					<li class="header-navigation-li"><a href="#" class="header-navigation-link">New Arrivals</a></li>
+					<li class="header-navigation-li"><a href="#" class="header-navigation-link">Brands</a></li>
+				</ul>
+			</nav>
+			<div class="search-box">
+				<img src="./icons/Frame.svg" alt="" class="magnifying-glass">
+				<input type="text" class="search" id="search" name="search" placeholder="Search for products...">
+			</div>
+			<div class="moode">
+				<img class="sun hidden" id="btn-light" src="./icons/sun.png" alt="" width="28">
+				<img class="moon " id="btn-dark" src="./icons/moon-svgrepo-com.svg" alt="" width="28">
+			</div>
+		</div>
+	</header>
+	<div class="minu-navigation hidden">
+
+	</div>
+
+	<script src="./js/mode.js"></script>
+	<script src="./js/script.js"></script>
+</body>
+
+</html>
